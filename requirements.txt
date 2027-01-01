@@ -11,4 +11,4 @@ beautifulsoup4==4.15.0
 stealth-requests==2.0.6
 
 # Utilities
-python-dotenv==1.2.4
+python-dotenv==1.2.5
